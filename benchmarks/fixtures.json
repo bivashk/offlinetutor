@@ -1,0 +1,32 @@
+[
+{"title":"Adaptive receivers","items":[
+["lms","Least mean squares (LMS) adapts filter weights with a stochastic gradient step to reduce the mean squared difference between desired and actual output.","What is LMS?"],
+["rls","Recursive least squares (RLS) updates a weighted least-squares solution as new samples arrive. It typically converges faster than LMS at greater computational cost.","Which estimator settles faster but needs more computation?"],
+["forgetting","A forgetting factor below unity discounts old observations so a recursive estimator can track a changing channel.","How can yesterday’s samples count less than recent ones?"],
+["training","During supervised training the receiver compares its output with a known pilot sequence to estimate the error.","How does a receiver learn when the transmitted symbols are known?"],
+["decision","In decision-directed operation detected symbols supply the reference. Incorrect decisions can propagate through later updates.","Why can a bad guess contaminate later adjustments?"],
+["selection","Selection diversity connects only the branch with the highest instantaneous signal-to-noise ratio to the demodulator.","What is selection diversity?"],
+["combining","Equal gain combining co-phases the antenna signals and sums them using identical weights.","Which method aligns phases before adding signals equally?"],
+["delay","A tapped delay line keeps successive input samples available to a weighted sum, letting the filter account for channel memory.","How does a filter retain earlier inputs?"]],
+"absent":["What exact pilot length did the receiver use in the field trial?","Which manufacturer supplied the antenna array?"]},
+{"title":"Landscape processes","items":[
+["weathering","Mechanical weathering breaks rock into smaller fragments in place. Water expanding as it freezes inside a crack can split a boulder.","Which process splits a boulder without carrying the pieces away?"],
+["erosion","Erosion removes loose material and transports it away by wind, moving water or ice.","What is erosion?"],
+["deposition","Deposition occurs when a transporting medium loses energy and releases its sediment load.","Why does sand accumulate where a river slows down?"],
+["porosity","Porosity measures the fraction of a rock's volume occupied by void spaces, regardless of whether they are connected.","Which measurement describes empty space even when isolated?"],
+["permeability","Permeability describes how readily fluid passes through connected pores. Isolated cavities contribute little to flow.","Why might water struggle to move through a rock full of holes?"],
+["meander","On a river bend faster water tends to scour the outer bank. Lower velocities on the inner bank favor deposition.","Which side of a curved river channel gets worn away?"],
+["infiltration","Infiltration is the entry of surface water into the soil. Compaction can reduce the rate of entry.","How does compaction affect infiltration?"],
+["watershed","A drainage divide is a topographic boundary separating runoff that reaches different outlets.","Why can rain falling on opposite sides of a ridge reach different rivers?"]],
+"absent":["How old is the oldest boulder at the survey site?","What was the measured porosity of sample B?"]},
+{"title":"Business costs","items":[
+["fixed","Total fixed cost stays constant over a relevant range of output. Monthly rent is a common example.","Which expense stays the same when a bakery sells more loaves?"],
+["variable","Total variable cost changes with output. With a constant unit price, ingredients for twice as many loaves cost twice as much.","What happens to the total ingredients bill when production doubles?"],
+["marginal","Marginal cost is the additional expenditure required for one more unit of production.","Which measure tells me the expense of making one extra item?"],
+["sunk","A sunk cost has already been incurred and cannot be recovered. It should be excluded when comparing future alternatives.","Should an irreversible past payment affect today's choice?"],
+["opportunity","Opportunity cost is the value of the best alternative forgone when a resource is committed to one use.","What do I sacrifice by using my own shop space instead of renting it out?"],
+["contribution","Contribution margin per unit equals selling price minus variable cost per unit. It is available to cover fixed costs and profit.","How is contribution margin per unit calculated?"],
+["breakeven","Break-even quantity equals total fixed cost divided by contribution margin per unit when the margin is positive.","At what sales volume does revenue cover all expenses?"],
+["average","Average fixed cost divides the fixed expenditure by the number of units produced. It declines as the same expense is spread across more units.","Why does rent per loaf fall as output grows?"]],
+"absent":["What is the bakery's actual monthly rent in rupees?","Which accounting firm prepared these figures?"]}
+]
